@@ -1,33 +1,33 @@
 id,name,abrv,division,primaryColor,logo,current_playoffs,current_round2,current_conf,current_final,current_win,current_points,goals,goals against,date
-1,Anaheim Ducks,ANA,Pacific,#CF4520,/Images/ducks.png,33.8%,13.5%,5.6%,2.3%,0.9%,87.0,278,285,12/18/2026
-2,Boston Bruins,BOS,Atlantic,#000000,/Images/bruins.png,59.6%,24.9%,10.8%,4.6%,1.9%,94.0,272,258,12/18/2026
-3,Buffalo Sabres,BUF,Atlantic,#003087,/Images/sabres.png,14.7%,4.7%,1.6%,0.5%,0.2%,85.8,254,275,12/18/2026
-4,Calgary Flames,CGY,Pacific,#D2001C,/Images/flames.png,2.9%,0.8%,0.2%,0.1%,0.0%,77.1,224,283,12/18/2026
-5,Carolina Hurricanes,CAR,Metropolitan,#CE1126,/Images/canes.png,99.9%,57.5%,32.5%,18.0%,9.8%,114.1,292,209,12/18/2026
-6,Chicago Blackhawks,CHI,Central,#CF0A2C,/Images/blackhawks.png,0.4%,0.1%,0.0%,0.0%,0.0%,74.4,229,296,12/18/2026
-7,Colorado Avalanche,COL,Central,#6F263D,/Images/avalanche.png,95.4%,51.7%,27.5%,14.7%,7.6%,104.3,283,233,12/18/2026
-8,Columbus Blue Jackets,CBJ,Metropolitan,#002654,/Images/blue jackets.png,8.5%,3.0%,1.0%,0.3%,0.1%,83.3,235,264,12/18/2026
-9,Dallas Stars,DAL,Central,#00843D,/Images/stars.png,94.3%,56.5%,33.3%,19.1%,10.5%,103.9,262,230,12/18/2026
-10,Detroit Red Wings,DET,Atlantic,#ce1126,/Images/red wings.png,2.1%,0.7%,0.2%,0.1%,0.0%,78.5,227,259,12/18/2026
-11,Edmonton Oilers,EDM,Pacific,#00205B,/Images/oilers.png,99.1%,51.4%,22.4%,10.2%,4.5%,105.9,275,237,12/18/2026
-12,Florida Panthers,FLA,Atlantic,#c8102E,/Images/panthers.png,88.4%,44.4%,22.2%,10.9%,5.5%,100.2,259,237,12/18/2026
-13,Los Angeles Kings,LAK,Pacific,#000000,/Images/kings.png,44.4%,21.1%,10.2%,5.0%,2.3%,88.9,253,253,12/18/2026
-14,Minnesota Wild,MIN,Central,#154734,/Images/wild.png,96.1%,47.1%,22.2%,10.6%,4.9%,104.9,267,228,12/18/2026
-15,Montreal Canadiens,MTL,Atlantic,#AF1E2D,/Images/canadiens.png,55.8%,23.1%,9.9%,4.1%,1.8%,93.6,254,255,12/18/2026
-16,Nasvhille Predators,NSH,Central,#FFB81C,/Images/predators.png,45.4%,17.0%,6.6%,2.5%,0.9%,92.7,258,260,12/18/2026
-17,New Jersey Devils,NJD,Metropolitan,#CE1126,/Images/devils.png,98.5%,46.5%,20.7%,9.6%,4.5%,107.0,286,236,12/18/2026
-18,New York Islanders,NYI,Metropolitan,#00539b,/Images/islanders.png,17.5%,5.8%,2.0%,0.6%,0.2%,86.4,243,258,12/18/2026
-19,New York Rangers,NYR,Metropolitan,#0038A8,/Images/rangers.png,64.7%,33.0%,16.7%,8.6%,4.4%,94.5,251,249,12/18/2026
-20,Ottawa Senators,OTT,Atlantic,#000000,/Images/senators.png,96.9%,52.2%,26.6%,13.3%,6.7%,104.9,262,231,12/18/2026
-21,Philadelphia Flyers,PHI,Metropolitan,#F74902,/Images/flyers.png,8.0%,3.3%,1.4%,0.6%,0.3%,83.2,238,260,12/18/2026
-22,Pittsburgh Penguins,PIT,Metropolitan,#040707,/Images/penguins.png,8.3%,3.3%,1.4%,0.6%,0.2%,83.4,263,277,12/18/2026
-23,San Jose Sharks,SJS,Pacific,#006D75,/Images/sharks.png,10.7%,3.6%,1.2%,0.4%,0.1%,82.5,252,300,12/18/2026
-24,Seattle Kraken,SEA,Pacific,#68a2b9,/Images/kraken.png,23.0%,7.5%,2.5%,0.8%,0.3%,85.2,259,282,12/18/2026
-25,St. Louis Blues,STL,Central,#002F87,/Images/blues.png,47.2%,19.7%,8.4%,3.6%,1.5%,92.6,262,262,12/18/2026
-26,Tampa Bay Lightning,TBL,Atlantic,#002868,/Images/lightning.png,92.5%,53.9%,30.8%,16.8%,9.2%,101.9,267,245,12/18/2026
-27,Toronto Maple Leafs,TOR,Atlantic,#00205b,/Images/leafs.png,7.9%,3.5%,1.6%,0.7%,0.3%,83.2,254,266,12/18/2026
-28,Utah Mammoth,UTA,Central,#5c88da,/Images/utah.png,68.3%,31.1%,14.5%,6.6%,2.9%,96.2,265,260,12/18/2026
-29,Vancouver Canucks,VAN,Pacific,#00205B,/Images/canucks.png,0.0%,0.0%,0.0%,0.0%,0.0%,58.0,236,329,12/18/2026
-30,Vegas Golden Knights,VGK,Pacific,#B4975A,/Images/golden knights.png,98.8%,61.8%,37.8%,21.0%,11.7%,105.3,279,244,12/18/2026
-31,Washington Capitals,WSH,Metropolitan,#041E42,/Images/capitals.png,76.8%,40.2%,20.7%,10.7%,5.5%,96.9,285,262,12/18/2026
-32,Winnipeg Jets,WPG,Central,#004C97,/Images/jets.png,40.1%,17.1%,7.5%,3.2%,1.3%,91.7,254,254,12/18/2026
+1,Anaheim Ducks,ANA,Pacific,#CF4520,/Images/ducks.png,28.6%,11.5%,4.7%,1.9%,0.8%,85.9,277,285,12/19/2026
+2,Boston Bruins,BOS,Atlantic,#000000,/Images/bruins.png,59.8%,25.0%,10.7%,4.5%,1.9%,94.1,272,258,12/19/2026
+3,Buffalo Sabres,BUF,Atlantic,#003087,/Images/sabres.png,18.0%,5.7%,1.9%,0.6%,0.2%,86.8,255,275,12/19/2026
+4,Calgary Flames,CGY,Pacific,#D2001C,/Images/flames.png,3.1%,0.9%,0.3%,0.1%,0.0%,77.1,224,283,12/19/2026
+5,Carolina Hurricanes,CAR,Metropolitan,#CE1126,/Images/canes.png,99.9%,57.9%,32.6%,17.9%,9.7%,114.9,293,209,12/19/2026
+6,Chicago Blackhawks,CHI,Central,#CF0A2C,/Images/blackhawks.png,0.5%,0.1%,0.0%,0.0%,0.0%,75.4,232,294,12/19/2026
+7,Colorado Avalanche,COL,Central,#6F263D,/Images/avalanche.png,95.3%,51.7%,27.5%,14.6%,7.4%,104.4,284,234,12/19/2026
+8,Columbus Blue Jackets,CBJ,Metropolitan,#002654,/Images/blue jackets.png,8.4%,2.9%,1.0%,0.4%,0.1%,83.2,235,264,12/19/2026
+9,Dallas Stars,DAL,Central,#00843D,/Images/stars.png,94.1%,56.1%,33.3%,19.1%,10.6%,103.9,263,230,12/19/2026
+10,Detroit Red Wings,DET,Atlantic,#ce1126,/Images/red wings.png,1.4%,0.5%,0.2%,0.0%,0.0%,77.5,226,261,12/19/2026
+11,Edmonton Oilers,EDM,Pacific,#00205B,/Images/oilers.png,99.2%,50.9%,22.5%,10.2%,4.5%,105.9,275,237,12/19/2026
+12,Florida Panthers,FLA,Atlantic,#c8102E,/Images/panthers.png,88.3%,45.0%,22.7%,11.2%,5.6%,100.2,259,237,12/19/2026
+13,Los Angeles Kings,LAK,Pacific,#000000,/Images/kings.png,46.0%,22.1%,10.6%,5.0%,2.4%,88.8,253,253,12/19/2026
+14,Minnesota Wild,MIN,Central,#154734,/Images/wild.png,97.0%,47.7%,22.3%,10.7%,5.0%,105.7,266,227,12/19/2026
+15,Montreal Canadiens,MTL,Atlantic,#AF1E2D,/Images/canadiens.png,54.2%,22.4%,9.4%,4.0%,1.7%,93.4,253,256,12/19/2026
+16,Nasvhille Predators,NSH,Central,#FFB81C,/Images/predators.png,50.5%,18.8%,7.0%,2.6%,1.0%,93.7,260,258,12/19/2026
+17,New Jersey Devils,NJD,Metropolitan,#CE1126,/Images/devils.png,98.5%,46.7%,21.1%,9.8%,4.5%,107.0,286,236,12/19/2026
+18,New York Islanders,NYI,Metropolitan,#00539b,/Images/islanders.png,21.5%,7.2%,2.4%,0.8%,0.3%,87.5,243,257,12/19/2026
+19,New York Rangers,NYR,Metropolitan,#0038A8,/Images/rangers.png,58.0%,29.5%,15.0%,7.6%,3.9%,93.3,248,251,12/19/2026
+20,Ottawa Senators,OTT,Atlantic,#000000,/Images/senators.png,95.6%,51.2%,26.2%,13.3%,6.7%,103.7,259,233,12/19/2026
+21,Philadelphia Flyers,PHI,Metropolitan,#F74902,/Images/flyers.png,9.9%,4.1%,1.7%,0.7%,0.3%,84.1,240,259,12/19/2026
+22,Pittsburgh Penguins,PIT,Metropolitan,#040707,/Images/penguins.png,10.1%,4.0%,1.7%,0.7%,0.3%,84.3,265,278,12/19/2026
+23,San Jose Sharks,SJS,Pacific,#006D75,/Images/sharks.png,11.5%,3.8%,1.3%,0.4%,0.1%,82.5,252,300,12/19/2026
+24,Seattle Kraken,SEA,Pacific,#68a2b9,/Images/kraken.png,23.4%,7.5%,2.5%,0.8%,0.3%,85.1,260,283,12/19/2026
+25,St. Louis Blues,STL,Central,#002F87,/Images/blues.png,45.8%,19.3%,8.2%,3.4%,1.4%,92.6,262,262,12/19/2026
+26,Tampa Bay Lightning,TBL,Atlantic,#002868,/Images/lightning.png,92.2%,53.9%,30.9%,17.0%,9.3%,101.9,267,245,12/19/2026
+27,Toronto Maple Leafs,TOR,Atlantic,#00205b,/Images/leafs.png,7.7%,3.4%,1.6%,0.7%,0.3%,83.2,254,266,12/19/2026
+28,Utah Mammoth,UTA,Central,#5c88da,/Images/utah.png,67.1%,31.0%,14.7%,6.8%,3.1%,96.2,265,260,12/19/2026
+29,Vancouver Canucks,VAN,Pacific,#00205B,/Images/canucks.png,0.0%,0.0%,0.0%,0.0%,0.0%,58.0,236,329,12/19/2026
+30,Vegas Golden Knights,VGK,Pacific,#B4975A,/Images/golden knights.png,98.8%,61.7%,37.7%,21.0%,11.4%,105.1,278,245,12/19/2026
+31,Washington Capitals,WSH,Metropolitan,#041E42,/Images/capitals.png,76.6%,40.6%,20.9%,10.9%,5.7%,96.9,285,262,12/19/2026
+32,Winnipeg Jets,WPG,Central,#004C97,/Images/jets.png,39.1%,16.9%,7.4%,3.2%,1.4%,91.7,254,254,12/19/2026
